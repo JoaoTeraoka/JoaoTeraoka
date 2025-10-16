@@ -1,0 +1,110 @@
+:root {
+    --primary-color: #1d1d1d;
+    --secondary-color: #193a1c;
+    --terceary-color:#0e530e;
+    --accent-color: #1a8b0b4d;
+    --dark-color: #000000;
+    --light-color: #ffffff59;
+    --gray-color: #c0c6cc;
+    --border-radius: 12px;
+    --shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background:linear-gradient(135deg , var(--light-color) , var(--gray-color));
+    color: var(--dark-color);
+    line-height: 1.6rem;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+header {
+    background: var(--light-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+    overflow: hidden;
+    border: 4px solid var(--light-color);
+    box-shadow: var(--shadow);
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+    gap: 3rem;
+    border: 4px solid var(--terceary-color);
+    box-shadow: var(--shadow);
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--terceary-color);
+    box-shadow: var(--shadow);
+}
+
+.profile-info h1{
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 3rem;
+    background: linear-gradient(135deg, var(--terceary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+main {
+    background: var(--light-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+    overflow: hidden;
+    padding: 1rem;
+    gap: 1.5rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border: 4px solid var(--terceary-color);
+    box-shadow: var(--shadow);
+}
+
+.skill-header{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+.skill-name{
+    font-weight: 500;
+}
+
+.skill-porcentage{
+    color: var(---color);
+    font-weight: 600;
+}
+
+.skill-bar{
+    height: 8px;
+    background: #26803A;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-progress{
+    height: 100px;
+    background: linear-gradient(90 deg, var(--primary-color), var(--secondary-color));
+    border-radius: 10px;
+    transition: width 1.5s ease-in-out;
+}
+
